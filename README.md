@@ -13,7 +13,7 @@
 ## A Cheerful and second bachelor year student in coding and web development from France.
 
 ### Who am I ?
-Currently a student at IIM for the graduating promotion of 2026, I am more focused on programming and the art of innovation in every way. I do my best to be able to develop in these areas that will bring me a lot in my life project. Overflowing with energy, I attach great importance to the work I do individually as well as in teams.
+Previously a student at IIM for the graduating promotion of 2026, I am more focused on programming and the art of innovation in every way. I do my best to be able to develop in these areas that will bring me a lot in my life project. Overflowing with energy, I attach great importance to the work I do individually as well as in teams.
 Passionated by sports, drawing, games and reading the gore , Criminology and police styles of books, I reconcile my two Universes to be the most productive.
 
 
