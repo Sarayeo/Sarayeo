@@ -3,7 +3,7 @@
 <!--                    SARA YEO                           -->
 <!-- ===================================================== -->
 
-<h1 align="center">✦ Sara Fiéla Yéo</h1>
+<h1 align="center"> Sara Fiéla Yéo</h1>
 
 <h3 align="center">
   Product Owner · Product Manager · Digital Project Manager
@@ -24,7 +24,7 @@
 
 ---
 
-## ✧ ABOUT ME
+##  ABOUT ME
 
 Hello, I'm Sara!
 
@@ -33,7 +33,7 @@ I'm a **Product Owner and Junior Product Manager** with a background in digital 
 I enjoy working at the intersection of **business, technology and user experience**, turning complex needs into clear, useful and measurable digital solutions.
 
 
-## ✧ WHAT I BRING TO THE TABLE
+##  WHAT I BRING TO THE TABLE
 
 | Product & Strategy | Delivery & Collaboration | Technical Background |
 |:---|:---|:---|
@@ -45,7 +45,7 @@ I enjoy working at the intersection of **business, technology and user experienc
 | Continuous Improvement | Change Management | HTML / CSS |
 
 
-## ✧ TECH STACK & TOOLS
+##  TECH STACK & TOOLS
 
 ### Languages & Development
 
@@ -70,7 +70,7 @@ I enjoy working at the intersection of **business, technology and user experienc
 </p>
 
 
-## ✧ BEYOND THE SCREEN
+##  BEYOND THE SCREEN
 
 I believe curiosity fuels creativity.
 
@@ -83,7 +83,7 @@ Outside of product and technology, I enjoy:
 
 ---
 
-## ✧ LET'S CONNECT!
+##  LET'S CONNECT!
 
 I'm always happy to connect with people who enjoy building, improving and thinking about digital products.
 
